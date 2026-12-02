@@ -3,7 +3,6 @@
 - 🏥 Currently working on scalable EMR systems in healthcare
 - 🧑‍💻 Experience in full-stack apps, backend APIs & user-focused UI/UX
 - 📝 I regularly write articles on [https://muazim.substack.com/](https://muazim.substack.com/)
-- 📫 How to reach me **mail@muaizm.com**
 - ⚡ Fun fact **i stalk people on github**
 - 🧠 Strong believer in mastering fundamentals over chasing trends 
 <!--
